@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="electronics.xsl"?>
+
+<electronics>
+    <product>
+        <name>iPhone 13</name>
+        <brand>Apple</brand>
+        <price>65000</price>
+    </product>
+
+    <product>
+        <name>Galaxy S21</name>
+        <brand>Samsung</brand>
+        <price>55000</price>
+    </product>
+
+    <product>
+        <name>Redmi Note 12</name>
+        <brand>Xiaomi</brand>
+        <price>18000</price>
+    </product>
+</electronics>
